@@ -1,0 +1,221 @@
+<!--
+AIPEPEX - Single-file GitHub Pages website (index.html)
+Dark futuristic theme for AIPEPEX (AIPX)
+
+Instructions:
+1) Download this index.html file from the canvas.
+2) Create a public repository named: yourusername.github.io
+3) Upload index.html to the repository root and commit to branch main.
+4) In GitHub: Settings → Pages → Deploy from branch = main, folder = / (root).
+5) Replace placeholders: YOUR_X_HANDLE, YOUR_TELELEGRAM_LINK, PUMP_FUN_TOKEN_LINK
+6) Optional: Add a real logo image in place of the logo placeholder.
+
+This single file contains embedded CSS and minimal JS so it works instantly on GitHub Pages.
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AIPEPEX (AIPX) — The AI-powered meme mascot</title>
+  <meta name="description" content="AIPEPEX (AIPX) — Where viral intelligence meets unstoppable hype. AI-powered meme mascot on Solana." />
+  <link rel="icon" href="data:,"><style>
+  /* Basic Reset */
+  :root{
+    --bg:#0b0f14; --card:#0f1720; --muted:#9aa7b2; --accent:#6bf; --accent2:#7f5dff; --glass: rgba(255,255,255,0.03);
+    --neon: linear-gradient(90deg, var(--accent), var(--accent2));
+    --radius:14px; --maxw:1100px;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0;background:radial-gradient(ellipse at 20% 10%, rgba(127,93,255,0.06), transparent 10%), linear-gradient(180deg,#05060a 0%, #0b0f14 100%);color:#e6eef6}
+  a{color:inherit;text-decoration:none}
+  .container{max-width:var(--maxw);margin:30px auto;padding:24px}
+  header{display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .brand{display:flex;align-items:center;gap:14px}
+  .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,#2a2e6a,#0f7bd8);display:grid;place-items:center;font-weight:700;font-size:18px}
+  .brand h1{margin:0;font-size:18px;letter-spacing:0.6px}
+  nav{display:flex;gap:12px;align-items:center}
+  nav a{padding:8px 12px;border-radius:10px;color:var(--muted);font-weight:600}
+  nav a.cta{background:var(--glass);border:1px solid rgba(255,255,255,0.04);color:#fff}
+
+  /* Hero */
+  .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center;margin-top:28px}
+  .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:22px;border-radius:var(--radius);box-shadow:0 6px 30px rgba(7,10,15,0.7);border:1px solid rgba(255,255,255,0.02)}
+  .hero h2{margin:0 0 12px 0;font-size:28px}
+  .tag{color:var(--muted);margin-bottom:18px}
+  .primary-btn{display:inline-block;padding:12px 18px;border-radius:12px;background:var(--neon);background-size:200% 200%;color:#041126;font-weight:800}
+  .secondary{display:inline-block;margin-left:10px;padding:10px 14px;border-radius:12px;border:1px solid rgba(255,255,255,0.04);color:var(--muted)}
+
+  .stats{display:flex;gap:12px;margin-top:18px}
+  .stat{flex:1;background:rgba(255,255,255,0.02);padding:12px;border-radius:10px;text-align:center}
+  .stat strong{display:block;font-size:18px}
+  .small{color:var(--muted);font-size:13px}
+
+  /* Card right */
+  .right-card{padding:18px;background:linear-gradient(180deg, rgba(127,93,255,0.06), rgba(107,191,255,0.02));border-radius:12px}
+  .right-card h3{margin:0 0 10px}
+  .buy-btn{display:block;text-align:center;padding:12px;border-radius:12px;background:linear-gradient(90deg,#5ef 40%,#7f5dff 100%);color:#041126;font-weight:700}
+  .muted{color:var(--muted);font-size:13px}
+
+  /* Sections */
+  section{margin-top:26px}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .roadmap .step{padding:12px;border-radius:10px;background:rgba(255,255,255,0.015)}
+  footer{margin-top:40px;padding:18px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);display:flex;justify-content:space-between;align-items:center}
+
+  /* Responsive */
+  @media (max-width:900px){.hero{grid-template-columns:1fr;}.grid-3{grid-template-columns:1fr}}
+
+  /* subtle glow */
+  .neon{background: -webkit-linear-gradient(45deg,#6bf,#7f5dff);-webkit-background-clip: text;color: transparent}
+  .logo-text{font-weight:800;letter-spacing:0.8px}
+  .placeholder{height:160px;background:linear-gradient(90deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">AIPX</div>
+        <div>
+          <h1 class="logo-text">AIPEPEX <span style="color:var(--muted);font-weight:600;font-size:13px">AIPX</span></h1>
+          <div class="small">The AI-powered meme mascot</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#tokenomics">Tokenomics</a>
+        <a href="#roadmap">Roadmap</a>
+        <a class="cta" href="#community">Community</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div class="card">
+          <h2>AIPEPEX <span class="neon">AIPX</span></h2>
+          <div class="tag">AIPX: The future of memes, powered by AI.</div>
+          <p class="muted">AIPEPEX is a viral mascot that learns, creates, and amplifies meme culture. Born on Solana, built for speed and hype. Community-first, AI-driven, and ready to trend.</p>
+
+          <div class="stats">
+            <div class="stat">
+              <strong>1B</strong>
+              <div class="small">Total supply</div>
+            </div>
+            <div class="stat">
+              <strong>Fair</strong>
+              <div class="small">Launch</div>
+            </div>
+            <div class="stat">
+              <strong>Auto</strong>
+              <div class="small">Bonding liquidity</div>
+            </div>
+          </div>
+
+          <div style="margin-top:18px">
+            <a class="primary-btn" href="#community">Join the Hype</a>
+            <a class="secondary" href="#how-to-buy">How to Buy</a>
+          </div>
+        </div>
+
+        <aside class="right-card card">
+          <h3>Quick Launch</h3>
+          <div class="muted">Minted on Pump.fun — bonding curve liquidity will activate on demand.</div>
+          <div style="height:12px"></div>
+          <div class="placeholder">LOGO PLACEHOLDER</div>
+          <div style="height:12px"></div>
+          <a class="buy-btn" href="https://pump.fun" target="_blank" rel="noopener">Create / View on Pump.fun</a>
+          <div style="height:10px"></div>
+          <div class="small">Token link: <span id="token-link">Not minted yet</span></div>
+        </aside>
+      </div>
+
+      <section id="about" class="card">
+        <h3>About AIPEPEX</h3>
+        <p class="muted">AIPEPEX is a meme character powered by lightweight AI utilities. It generates memes, detects trending topics, and helps the community craft viral campaigns. The mascot evolves through community input and AI tuning — a hybrid between fun and utility.</p>
+      </section>
+
+      <section id="tokenomics" class="card">
+        <h3>Tokenomics</h3>
+        <div class="muted">Designed for fair distribution and viral growth.</div>
+        <div style="height:12px"></div>
+        <div class="grid-3">
+          <div class="card">
+            <strong>Supply</strong>
+            <div class="small">1,000,000,000 AIPX</div>
+          </div>
+          <div class="card">
+            <strong>Launch</strong>
+            <div class="small">Fair launch via Pump.fun bonding curve</div>
+          </div>
+          <div class="card">
+            <strong>Team</strong>
+            <div class="small">No allocation — community driven</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="roadmap" class="card roadmap">
+        <h3>Roadmap</h3>
+        <div class="grid-3" style="margin-top:12px">
+          <div class="step">
+            <strong>Phase 1 — Launch</strong>
+            <div class="small">Pump.fun launch • X/Twitter & Telegram live • First AI meme release</div>
+          </div>
+          <div class="step">
+            <strong>Phase 2 — Tools</strong>
+            <div class="small">AI meme generator • Trend scanner • Bot for community</div>
+          </div>
+          <div class="step">
+            <strong>Phase 3 — Expansion</strong>
+            <div class="small">Influencer pushes • Meme battles • Optional NFTs & merch</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="how-to-buy" class="card">
+        <h3>How to Buy</h3>
+        <ol class="muted">
+          <li>Create a Solana wallet (Phantom, Solflare, Backpack).</li>
+          <li>Buy a small amount of SOL (0.5–2 SOL recommended) on an exchange and send to your wallet.</li>
+          <li>Visit Pump.fun and search for AIPEPEX or paste the token link once minted.</li>
+          <li>Follow Pump.fun buy process — bonding curve handles liquidity.</li>
+        </ol>
+        <div class="small">Important: Meme tokens are high risk. Do not invest more than you can afford to lose.</div>
+      </section>
+
+      <section id="community" class="card">
+        <h3>Community</h3>
+        <p class="muted">Join the AIPEPEX community to get AI-generated memes, trend alerts, and exclusive events.</p>
+        <div style="height:12px"></div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="secondary" href="https://twitter.com/YOUR_X_HANDLE" target="_blank">Follow on X</a>
+          <a class="secondary" href="YOUR_TELEGRAM_LINK" target="_blank">Join Telegram</a>
+          <a class="secondary" href="https://pump.fun" target="_blank">View on Pump.fun</a>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="small">© <span id="year"></span> AIPEPEX — Built for the memeverse</div>
+      <div class="small">Made with ♥ · <a href="#roadmap">Roadmap</a> · <a href="#how-to-buy">How to Buy</a></div>
+    </footer>
+  </div>
+
+  <script>
+    // Replaceable values (user should replace placeholders after upload)
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // If you mint and have a Pump.fun token link, replace this with the real URL
+    var tokenLinkEl = document.getElementById('token-link');
+    var minted = false; // set to true when you have the Pump.fun URL
+    if(!minted){ tokenLinkEl.textContent = 'Not minted yet'; } else { tokenLinkEl.innerHTML = '<a href="PUMP_FUN_TOKEN_LINK" target="_blank">View Token</a>'; }
+
+    // Simple copy-to-clipboard helper for addresses (optional)
+    function copyText(t){ navigator.clipboard && navigator.clipboard.writeText(t).then(()=>alert('Copied')) }
+  </script>
+</body>
+</html>
